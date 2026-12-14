@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Администрация - Сладката Лавка</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header>
+            <h1>🌸 Сладката Лавка</h1>
+            <p>Административен панел</p>
+        </header>
+
+        <nav>
+            <button onclick="showSection('orders')">📋 Поръчки</button>
+            <button onclick="showSection('products')">🧁 Продукти</button>
+            <button onclick="showSection('breaks')">⏰ Междучасия</button>
+        </nav>
+
+        <main>
+
+            <section id="orders" class="section">
+                <h2>📋 Управление на поръчките</h2>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3>0</h3>
+                        <p>Общо поръчки</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>0</h3>
+                        <p>Нови поръчки</p>
+                    </div>
+                </div>
+
+                <div id="orderList">
+                    <p>Все още няма поръчки.</p>
+                </div>
+            </section>
+
+            <section id="products" class="section" hidden>
+                <h2>🧁 Управление на продуктите</h2>
+
+                <input type="text" id="productName"
+                    placeholder="Име на продукта">
+
+                <input type="number" id="productPrice"
+                    placeholder="Цена в евро" step="0.01">
+
+                <button onclick="addProduct()">
+                    ➕ Добави продукт
+                </button>
+
+                <div id="productList"></div>
+            </section>
+
+            <section id="breaks" class="section" hidden>
+                <h2>⏰ Междучасия</h2>
+
+                <p>10:15 – Голямо междучасие</p>
+                <p>12:05 – Междучасие</p>
+                <p>14:40 – Междучасие</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

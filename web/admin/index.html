@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dunkin Donuts Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <main class="presentation">
+
+    <header class="presentation-head">
+      <div>
+        <span class="chapter">05</span>
+        <p>UI Design</p>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle">
+        ☼ <span id="themeLabel">Light Mood</span>
+      </button>
+    </header>
+
+    <section class="dashboard">
+
+      <aside class="sidebar">
+        <a class="brand" href="#">
+          <span class="brand-mark">🍩</span>
+          <span>
+            <b>DUNKIN’</b>
+            <strong>DONUTS</strong>
+          </span>
+        </a>
+
+        <nav class="navigation">
+          <a class="nav-link active" href="#overview">▦ Dashboard</a>
+          <a class="nav-link" href="#orders">🛒 Orders</a>
+          <a class="nav-link" href="#menu">▤ Menu</a>
+          <a class="nav-link" href="#branches">⌖ Branches</a>
+          <a class="nav-link" href="#employees">♙ Employees</a>
+          <a class="nav-link" href="#roles">♧ Roles</a>
+          <a class="nav-link" href="#reports">▥ Reports</a>
+        </nav>
+
+        <div class="promo-card">
+          <span class="promo-tag">NEW</span>
+          <div class="promo-art">🍩 🧁</div>
+          <b>Sweet deals<br>every day!</b>
+        </div>
+
+        <div class="sidebar-bottom">
+          <button class="side-action" id="sideTheme">
+            ☼ Light mode
+            <i class="switch"></i>
+          </button>
+
+          <a class="side-action" href="#logout">↪ Logout</a>
+        </div>
+      </aside>
+
+      <section class="main-panel" id="overview">
+
+        <div class="topbar">
+          <div class="welcome">
+            <b>Welcome!</b>
+          </div>
+
+          <label class="search">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Search...">
+          </label>
+
+          <div class="top-actions">
+            <button class="icon-btn">♧</button>
+            <button class="icon-btn">♧</button>
+
+            <div class="profile">
+              <span class="avatar avatar-small">N</span>
+              <b>Nada</b>
+              <span>⌄</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+            <div class="ring ring-pink" style="--progress:48">
+              <span>48%</span>
+            </div>
+            <div>
+              <strong>240</strong>
+              <small>Total orders</small>
+              <em class="positive">↑ 12.5%</em>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="ring ring-orange" style="--progress:92">
+              <span>92%</span>
+            </div>
+            <div>
+              <strong>600$</strong>
+              <small>Total Revenue</small>
+              <em class="positive">↑ 8.2%</em>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="ring ring-coral" style="--progress:33">
+              <span>33%</span>
+            </div>
+            <div>
+              <strong>80</strong>
+              <small>Total Customers</small>
+              <em class="positive">↑ 4.6%</em>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="content-grid">
+
+          <article class="panel orders-panel" id="orders">
+            <div class="panel-heading">
+              <div>
+                <h2>Orders</h2>
+                <p class="legend">
+                  <span class="dot green"></span> Done
+                  <span class="dot yellow"></span> In progress
+                  <span class="dot red"></span> Canceled
+                </p>
+              </div>
+
+              <button class="pill-select">Today⌄</button>
+            </div>
+
+            <div class="table-wrap">
+              <table id="ordersTable">
+                <thead>
+                  <tr>
+                    <th>Order details</th>
+                    <th>Time and Date</th>
+                    <th>Price</th>
+                    <th>State</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>🥐 12 pcs Box</td>
+                    <td>11:45pm | 12-9-2025</td>
+                    <td>12$</td>
+                    <td><span class="status done">●</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>🍩 Doughnuts + coffee</td>
+                    <td>12:24pm | 12-9-2025</td>
+                    <td>10$</td>
+                    <td><span class="status progress">●</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>🍓 Mini Doughnuts</td>
+                    <td>1:03pm | 12-9-2025</td>
+                    <td>45$</td>
+                    <td><span class="status canceled">●</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="panel seller-panel">
+            <div class="panel-heading">
+              <h2>Best Seller</h2>
+              <button class="pill-select">September⌄</button>
+            </div>
+
+            <div class="bar-chart">
+              <div class="bar-group">
+                <div class="bar" style="--bar:76%"><i></i></div>
+                <small>Chocolate<br>doughnuts</small>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="--bar:58%"><i></i></div>
+                <small>Glazed<br>doughnuts</small>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="--bar:88%"><i></i></div>
+                <small>Strawberry<br>cream</small>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="--bar:69%"><i></i></div>
+                <small>Mini box</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel employees-panel" id="employees">
+            <div class="panel-heading">
+              <h2>Top Employees</h2>
+              <button class="pill-select">September⌄</button>
+            </div>
+
+            <div class="employee-list">
+              <div class="employee">
+                <span class="avatar avatar-one">AF</span>
+                <b>Ahmed Fouad</b>
+                <small>Branch Manager</small>
+                <span class="medal">🏅</span>
+              </div>
+
+              <div class="employee">
+                <span class="avatar avatar-two">SH</span>
+                <b>Sara Hesham</b>
+                <small>Customer Service</small>
+                <span class="medal">🥈</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel sales-panel" id="reports">
+            <div class="panel-heading">
+              <div>
+                <h2>Sales Rate</h2>
+                <p class="legend">
+                  <span class="dot pink"></span> Revenues
+                  <span class="dot orange"></span> Food
+                </p>
+              </div>
+
+              <button class="pill-select">Half Year⌄</button>
+            </div>
+
+            <div class="chart-wrap">
+              <canvas id="salesChart"></canvas>
+            </div>
+          </article>
+
+        </div>
+
+        <footer class="dashboard-footer">
+          <span>© 2025 Dunkin’ Dashboard</span>
+          <span>Made with ♥</span>
+        </footer>
+
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

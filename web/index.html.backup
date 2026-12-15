@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <title>Сладката Лавка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="lavka">
+    <h1>🌸 Сладката Лавка 🧁</h1>
+    <input type="text" placeholder="Твоето име и клас (напр. Елена, 7А)">
+    <select>
+      <option>Междучасие: 10:15 (Голямо)</option>
+      <option>Междучасие: 12:05</option>
+      <option>Междучасие: 14:40</option>
+    </select>
+    <div class="menu">
+      <label><input type="checkbox"> 🥐 Кроасан с шоколад — <b>2.00 €</b></label>
+      <label><input type="checkbox"> 🧁 Ягодов мъфин — <b>1.50 €</b></label>
+      <label><input type="checkbox"> 🧋 Бъбъл тий — <b>2.50 €</b></label>
+      <label><input type="checkbox"> 🍓 Фреш ягода — <b>1.80 €</b></label>
+    </div>
+    <a href="#gotovo" class="btn">💖 Поръчай за междучасието</a>
+    <div id="gotovo" class="msg">🎀 Поръчката е приета! Ще те чака готова на лавката! ✨</div>
+  </div>
+</body>
+</html>
